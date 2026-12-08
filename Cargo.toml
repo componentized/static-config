@@ -45,7 +45,7 @@ anyhow = "1"
 componentized-static-config = { path = "./crates/componentized-static-config", version = "=0.3.2-dev" }
 test-harness = { path = "./crates/test-harness" }
 wasmtime = "51"
-wit-bindgen = "0.63"
+wit-bindgen = "0.64"
 
 [dependencies]
 anyhow = { workspace = true }
